@@ -31,7 +31,7 @@ RegExp.escape(string);
 - [Is there a RegExp.escape function in Javascript? by Andrew Clover](https://stackoverflow.com/a/3561711/1413259)
 - [Polyfill for RegExp.escape ES7 proposal by Jordan Harband](https://github.com/es-shims/regexp.escape)
 - [XRegExp.escape(str) by Steven Levithan](http://xregexp.com/api/#escape)
-- [lodash.escaperegexp John-David Dalton, Mathias Bynens](https://www.npmjs.com/package/lodash.escaperegexp)
+- [lodash.escaperegexp by John-David Dalton, Mathias Bynens](https://www.npmjs.com/package/lodash.escaperegexp)
 - [RegExp - JavaScript by MDN contributors](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 
 
