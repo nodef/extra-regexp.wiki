@@ -4,13 +4,14 @@ Escapes string for use in [RegExp].
 require('extra-regexp');
 
 RegExp.escape('break. fix.');
-// 'break\. fix\.'
+// 'break\\. fix\\.'
+/* note : double backslashes represent a single backslash */
 
 RegExp.escape('(*.*)');
-// '\(\*\.\*\)'
+// '\\(\\*\\.\\*\\)'
 
-RegExp.escape('\d \D (?:)');
-// '\\d \\D \(\?\:\)'
+RegExp.escape('\\d \\D (?:)');
+// '\\\\d \\\\D \\(\\?:\\)'
 ```
 <br>
 <br>
