@@ -9,7 +9,7 @@ RegExp.escape('break. fix.');
 RegExp.escape('(*.*)');
 // '\(\*\.\*\)'
 
-RegExp.escape('(*.*)');
+RegExp.escape('\d \D (?:)');
 // '\\d \\D \(\?\:\)'
 ```
 <br>
