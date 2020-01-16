@@ -3,15 +3,15 @@ Unescapes [RegExp] string for readability.
 ```javascript
 require('extra-regexp');
 
-RegExp.escape('break. fix.');
-// 'break\\. fix\\.'
+RegExp.unescape('break\\. fix\\.');
+// 'break. fix.'
 /* note : double backslashes represent a single backslash */
 
-RegExp.escape('(*.*)');
-// '\\(\\*\\.\\*\\)'
+RegExp.unescape('\\(\\*\\.\\*\\)');
+// '(*.*)'
 
-RegExp.escape('\\d \\D (?:)');
-// '\\\\d \\\\D \\(\\?:\\)'
+RegExp.unescape('\\\\d \\\\D \\(\\?:\\)');
+// '\\d \\D (?:)'
 ```
 <br>
 <br>
@@ -19,9 +19,9 @@ RegExp.escape('\\d \\D (?:)');
 ## reference
 
 ```javascript
-RegExp.escape(string);
-// string: string to escape
-// return -> string 'escaped string'
+RegExp.unescape(string);
+// string: string to unescape
+// return -> string 'unescaped string'
 ```
 <br>
 <br>
