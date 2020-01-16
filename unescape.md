@@ -1,4 +1,4 @@
-Escapes string for use in [RegExp].
+Unescapes [RegExp] string for readability.
 
 ```javascript
 require('extra-regexp');
