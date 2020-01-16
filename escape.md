@@ -1,24 +1,16 @@
 Escapes string for use in [RegExp].
 
 ```javascript
-const fs = require('extra-fs');
+require('extra-regexp');
 
-fs.whichSync('node');
-// Map { 'node' => 'C:\\Program Files\\nodejs\\node.exe' }
+RegExp.escape('break. fix.');
+// 'break\. fix\.'
 
-fs.whichSync(/node/);
-// Map {
-//   'node' => 'C:\\Program Files\\nodejs\\node.exe',
-//   'nodevars' => 'C:\\Program Files\\nodejs\\nodevars.bat'
-// }
+RegExp.escape('(*.*)');
+// '\(\*\.\*\)'
 
-fs.whichSync(name => name.startsWith('node'), {
-  cwd: process.cwd()
-});
-// Map {
-//   'node' => 'C:\\Program Files\\nodejs\\node.exe',
-//   'nodevars' => 'C:\\Program Files\\nodejs\\nodevars.bat'
-// }
+RegExp.escape('(*.*)');
+// '\\d \\D \(\?\:\)'
 ```
 <br>
 <br>
