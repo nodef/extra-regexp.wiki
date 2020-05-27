@@ -1,3 +1,0 @@
-- https://www.npmjs.com/package/function-regex
-- https://www.npmjs.com/package/regex-function-name
-- https://www.npmjs.com/package/regex-native-function

@@ -1,2 +1,0 @@
-- https://www.npmjs.com/package/html-comment-regex
-- https://www.npmjs.com/package/dom-parser
