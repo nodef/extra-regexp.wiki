@@ -1,0 +1,15 @@
+- https://github.com/fitzgen/glob-to-regexp
+- https://www.npmjs.com/package/function-switch
+- https://www.npmjs.com/package/kd-glob-to-regexp
+- https://www.npmjs.com/package/glox
+- https://www.npmjs.com/package/glob2regexp
+- https://www.npmjs.com/package/polymatch
+- https://www.npmjs.com/package/glob-regex
+- https://www.npmjs.com/package/blob-to-regexp
+- https://www.npmjs.com/package/globrex
+- https://www.npmjs.com/package/bash-glob
+- https://www.npmjs.com/package/glob-to-regexp
+- https://www.npmjs.com/package/is-extglob
+- https://www.npmjs.com/package/is-glob
+- https://www.npmjs.com/package/glob-to-regexp
+- https://www.npmjs.com/package/is-valid-glob

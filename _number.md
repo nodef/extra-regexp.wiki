@@ -1,0 +1,3 @@
+- https://www.npmjs.com/package/float-regex
+- https://www.npmjs.com/package/percentage-regex
+- https://www.npmjs.com/package/is-hex

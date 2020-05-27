@@ -1,0 +1,11 @@
+- https://www.npmjs.com/package/regex-url
+- https://www.npmjs.com/package/url-regexp
+- https://www.npmjs.com/package/github-short-url-regex
+- https://www.npmjs.com/package/is-git-url
+- https://www.npmjs.com/package/css-url-regex
+- https://www.npmjs.com/package/get-css-urls
+- https://www.npmjs.com/package/match-url
+- https://www.npmjs.com/package/url-regexp-split
+- https://www.npmjs.com/package/css-url-regex
+- https://www.npmjs.com/package/is-git-url
+- https://www.npmjs.com/package/data-uri-regex
