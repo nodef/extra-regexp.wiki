@@ -5,3 +5,4 @@
 - https://www.npmjs.com/package/changelog-filename-regex
 - https://www.npmjs.com/package/@jouwomgeving/package-name-regexp
 - https://www.npmjs.com/package/coverage-code-regex
+scoped-regex	regex	Regular expression for matching scoped npm package names
