@@ -1,0 +1,1 @@
+- https://www.npmjs.com/package/es6-template-regex

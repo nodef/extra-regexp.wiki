@@ -1,0 +1,4 @@
+- https://www.npmjs.com/package/get-video-id
+- https://www.npmjs.com/package/youtube-regex
+- https://www.npmjs.com/package/coub-regex
+- https://www.npmjs.com/package/vimeo-regex

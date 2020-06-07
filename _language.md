@@ -1,0 +1,2 @@
+- https://www.npmjs.com/package/contains-chinese
+- https://www.npmjs.com/package/persian-rex

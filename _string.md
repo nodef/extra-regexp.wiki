@@ -1,0 +1,7 @@
+- https://www.npmjs.com/package/emoji-regex
+- https://www.npmjs.com/package/emoji-regex-latest
+- https://www.npmjs.com/package/regex-eol
+- https://www.npmjs.com/package/whitespace-regex
+- https://www.npmjs.com/package/non-4byte-chars-regex
+- https://www.npmjs.com/package/variation-selector-regex
+- https://www.npmjs.com/package/white-space-x

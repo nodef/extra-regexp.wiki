@@ -1,0 +1,2 @@
+- https://www.npmjs.com/package/ansi-regex
+- https://www.npmjs.com/package/has-ansi

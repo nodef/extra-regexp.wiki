@@ -1,0 +1,3 @@
+- https://www.npmjs.com/package/ext-regex
+- https://www.npmjs.com/package/glob-path-regex
+- https://www.npmjs.com/package/is-invalid-path

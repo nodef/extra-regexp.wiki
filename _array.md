@@ -1,1 +1,3 @@
 - https://www.npmjs.com/package/array.filter
+- https://sugarjs.com/docs/
+- https://github.com/raptorjs

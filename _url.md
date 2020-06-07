@@ -9,3 +9,4 @@
 - https://www.npmjs.com/package/css-url-regex
 - https://www.npmjs.com/package/is-git-url
 - https://www.npmjs.com/package/data-uri-regex
+- https://www.npmjs.com/package/domain-regex
